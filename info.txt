@@ -1,3 +1,4 @@
 Name:Muskan 
 age:21
-Address:jama
+Address:jamal
+hobbies:dancing singing
