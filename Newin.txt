@@ -1,0 +1,4 @@
+Name:Mina Tamang
+class:2
+age:5
+
